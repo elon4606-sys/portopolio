@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Abelio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+ <header class="navbar">
+  <div class="logo">RIFAL.</div>
+
+  <!-- TOGGLE MODE DI TENGAH -->
+  <button id="modeToggle" class="mode-toggle">
+    CHANGE MODE
+  </button>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Pricing</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+
+  <!-- HERO -->
+<section class="hero">
+     
+  <div class="hero-text">
+    <h1>I’m <span>ui/ux</span><br><strong>DESIGNER</strong></h1>
+    <p>Specialized in web design, UI/UX, Webflow, and front-end development.</p>
+    <button>LET’S CHAT</button>
+  </div>
+
+  <div class="hero-img">
+    <img src="img/poto.png" alt="Profile">
+
+    <!-- BUTTON DI BAWAH GAMBAR -->
+  <button class="chat-btn">CHAT ME</button>
+  </div>
+
+  <div class="hero-side-text">
+  <div class="left-text">
+    <p>SPECIALIZED IN WEB DESIGN,<br>UI/UX, WEBFLOW, AND<br>FRONT-END DEVELOPMENT.</p>
+  </div>
+
+  <div class="right-text">
+    <p>
+      Build a credible conversion-<br>
+      focused website that shows<br>
+      your ideal client exactly how<br>
+      you can help them.
+    </p>
+  </div>
+</div>
+
+</section>
+
+
+  <!-- SERVICES -->
+  <section class="services">
+  <!-- TOP CONTENT -->
+  <div class="services-top">
+    <div class="services-left">
+      <h2>ALL YOUR <span>design needs</span></h2>
+    </div>
+
+    <div class="services-right">
+      <p>
+        I help brands and individuals create high-quality digital
+        experiences through thoughtful design, strategy, and
+        front-end development that converts.
+      </p>
+      <button class="chat-service">CHAT ME</button>
+    </div>
+  </div>
+
+   <!-- TAGS / BUTTONS -->
+  <div class="service-tags messy">
+    <span>Landing Pages</span>
+    <span>Product Design</span>
+    <span>Websites</span>
+    <span>Mobile Apps</span>
+    <span>Logos</span>
+    <span>Copywriting</span>
+    <span>Digital Products</span>
+    <span>Social Media</span>
+  </div>
+</section>
+
+
+  <!-- PRICING -->
+  <section class="pricing">
+    <h2>PRICING <span>plan</span></h2>
+    <div class="pricing-cards">
+      <div class="card">
+        <h3>Basic</h3>
+        <p>Landing Page</p>
+        <strong>$99</strong>
+      </div>
+      <div class="card active">
+        <h3>Standard</h3>
+        <p>Website</p>
+        <strong>$199</strong>
+      </div>
+      <div class="card">
+        <h3>Premium</h3>
+        <p>Full Product</p>
+        <strong>$399</strong>
+      </div>
+    </div>
+  </section>
+  
+
+  <script>
+  const toggle = document.getElementById('modeToggle');
+  const body = document.body;
+
+  // cek mode tersimpan
+  if (localStorage.getItem('theme') === 'dark') {
+    body.classList.add('dark');
+  }
+
+  toggle.addEventListener('click', () => {
+    body.classList.toggle('dark');
+
+    // simpan mode
+    if (body.classList.contains('dark')) {
+      localStorage.setItem('theme', 'dark');
+    } else {
+      localStorage.setItem('theme', 'light');
+    }
+  });
+</script>
+
+
+</body>
+</html>
